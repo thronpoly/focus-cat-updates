@@ -12,15 +12,14 @@
 
 **[최신 버전 다운로드 →](https://github.com/thronpoly/focus-cat-updates/releases/latest)**
 
-1. **Assets**에서 `focus-cat-v버전번호.zip`을 다운로드합니다.
-2. 원하는 폴더에 **압축을 모두 해제**합니다.
-3. **Install-FocusCat.exe**를 실행합니다.
+1. **Assets**에서 **`FocusCat-Setup.exe`** 하나만 다운로드합니다.
+2. 다운로드한 파일을 실행합니다.
 
-설치 후 바로 실행되며, 다음 Windows 로그인부터 자동으로 켜집니다.
+압축을 풀거나 설치 폴더를 고를 필요가 없습니다. 설치가 끝나면 고양이가 바로 나타나고, 다음 Windows 로그인부터 자동으로 켜집니다.
 
-> **추천 경로:** `C:\Users\사용자이름\Apps\FocusCat`  
-> `Source code`는 설치 파일이 아닙니다. `.sha256`은 검증용 파일입니다.  
-> 설치 폴더의 파일들은 함께 보관해 주세요.
+> Windows x64용입니다.  
+> 설치 파일은 코드 서명되지 않아 Windows에서 발행자 경고가 표시될 수 있습니다.  
+> 함께 있는 `.zip`과 `.sha256`은 예전 버전의 업데이트와 검증에 쓰는 파일이라 받지 않아도 됩니다. `Source code`도 설치 파일이 아닙니다.
 
 ## ✨ 주요 기능
 
@@ -52,7 +51,7 @@
 - **예** → 다운로드·검증 후 설치
 - **아니오 / 창 닫기** → 다음 앱 실행까지 다시 묻지 않음
 
-자동 업데이트가 어렵다면 고양이를 **완전히 종료**하고, 최신 ZIP을 기존 설치 폴더에 덮어쓴 뒤 `Install-FocusCat.exe`를 실행하세요.
+자동 업데이트가 어렵다면 [최신 버전](https://github.com/thronpoly/focus-cat-updates/releases/latest)의 `FocusCat-Setup.exe`를 받아 실행하세요. 고양이 종류, 위치, 집중 기록은 그대로 유지됩니다.
 
 ## 🛠 문제 해결
 
@@ -63,7 +62,12 @@
 코드 서명이나 다운로드 평판이 부족하면 경고가 뜰 수 있습니다. 공식 저장소에서 받은 파일인지 확인하세요.
 
 **삭제하고 싶어요**  
-설치 폴더의 **Uninstall-FocusCat.exe**를 실행하세요.
+별도의 삭제 프로그램은 없습니다. 아래 순서로 지워 주세요.
+
+1. 고양이를 우클릭해 **종료**합니다.
+2. `Win + R`을 누르고 `%LOCALAPPDATA%\Programs`를 열어 **Focus Cat** 폴더를 삭제합니다.
+3. `Win + R`에서 `shell:startup`과 `shell:programs`를 각각 열어 **Focus Cat** 바로가기를 삭제합니다.
+4. 집중 기록과 설정까지 지우려면 `%LOCALAPPDATA%`의 **FocusCat** 폴더도 삭제합니다.
 
 ---
 
